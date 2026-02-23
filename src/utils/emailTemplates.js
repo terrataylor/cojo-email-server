@@ -116,7 +116,7 @@ const getAutoReplyEmail = (formData) => {
                         <p><strong>Your message:</strong></p>
                         <div class="message-quote">${message}</div>
                         
-                        <p>If you need immediate assistance, please feel free to email us directly at <a href="mailto:contactme@cojollc.com">contactme@cojollc.com</a>.</p>
+                        <p>If you need immediate assistance, please feel free to email us directly at <a href="mailto:CoJo.dreamhomes@gmail.com">CoJo.dreamhomes@gmail.com</a>.</p>
                         
                         <div class="signature">
                             <p style="margin-bottom: 5px;"><strong>Best regards,</strong></p>
